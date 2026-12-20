@@ -3,19 +3,17 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,25&height=200&section=header&text=Akshat%20Rai&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20LLM%20Systems%20%E2%80%A2%20Autonomous%20Agents&descAlignY=58&descAlign=50" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=false&width=700&lines=Building+Production-Grade+AI+Systems;LLM+%7C+RAG+Pipelines+%7C+Autonomous+Agents;Full+Stack+%7C+ML+Engineering+%7C+Backend;Computer+Science+%40+3rd+Year+%E2%80%94+Targeting+AI+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=false&width=800&lines=Building+Production-Grade+AI+Systems;LLM+%7C+RAG+Pipelines+%7C+Autonomous+Agents;MCP+Servers+%7C+Agent+Memory+%7C+Evals;B.Tech+AI+%26+ML+%40+BIT+Mesra+%E2%80%94+3rd+Year" alt="Typing SVG" />
 </a>
 
 <br/>
 <br/>
 
-![Student](https://img.shields.io/badge/CS%20Student-3rd%20Year-7C3AED?style=for-the-badge&logo=graduation-cap&logoColor=white)
+![Student](https://img.shields.io/badge/B.Tech%20AI%20%26%20ML-BIT%20Mesra%20%7C%203rd%20Year-7C3AED?style=for-the-badge&logo=graduation-cap&logoColor=white)
 ![Focus](https://img.shields.io/badge/Focus-LLM%20%26%20Agents-6D28D9?style=for-the-badge&logo=openai&logoColor=white)
 ![Location](https://img.shields.io/badge/📍%20Delhi%2C%20India-1E1B4B?style=for-the-badge)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Akshat-Rai0&label=Profile%20Views&color=7C3AED&style=flat-square)
-![Followers](https://img.shields.io/github/followers/Akshat-Rai0?label=Followers&style=flat-square&color=6D28D9&logo=github)
-![Stars](https://img.shields.io/github/stars/Akshat-Rai0?label=Total%20Stars&style=flat-square&color=4C1D95&logo=github)
 
 </div>
 
@@ -23,11 +21,9 @@
 
 ## 👤 About
 
-<img align="right" src="https://github-readme-stats-sigma-rosy-23.vercel.app/api?username=Akshat-Rai0&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0D1A&title_color=A78BFA&icon_color=7C3AED&text_color=C4B5FD&rank_icon=github" width="420"/>
+I am a **B.Tech AI & ML undergraduate at BIT Mesra** with a production track record in building and deploying **LLM-powered systems and intelligent autonomous pipelines**. My work spans the full stack of AI engineering — from raw model integration and retrieval-augmented generation to agentic orchestration, agent memory, MCP tooling, and real-world forecasting systems.
 
-I am a **Computer Science undergraduate** with a production track record in building and deploying **LLM-powered systems and intelligent autonomous pipelines**. My work spans the full stack of AI engineering — from raw model integration and retrieval-augmented generation to agentic orchestration, scheduling, and real-world forecasting systems.
-
-<br/>
+During my **ML internship at NTPC-NVVN (May–Jun 2026, Delhi)** I built and shipped a production electricity demand forecasting engine covering all Indian states.
 
 **🎯 Open To**
 
@@ -38,8 +34,6 @@ I am a **Computer Science undergraduate** with a production track record in buil
 • Backend Engineering with AI focus
 ```
 
-<br clear="right"/>
-
 ---
 
 ## 🛠 Tech Stack
@@ -47,18 +41,20 @@ I am a **Computer Science undergraduate** with a production track record in buil
 <div align="center">
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=python,js,ts,cpp,java&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,cpp&theme=dark" />
 
 ### Frontend
 <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite&theme=dark" />
 
 ### Backend & Databases
-<img src="https://skillicons.dev/icons?i=fastapi,django,flask,postgresql,sqlite,redis&theme=dark" />
+<img src="https://skillicons.dev/icons?i=fastapi,django,postgresql,sqlite&theme=dark" />
 
 ### AI / ML & Data
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C1C1C?style=flat-square&logo=chainlink&logoColor=A78BFA)
+![LangGraph](https://img.shields.io/badge/LangGraph-0D0D1A?style=flat-square&logoColor=A78BFA)
+![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-0D0D1A?style=flat-square&logoColor=A78BFA)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-0D0D1A?style=flat-square&logo=databricks&logoColor=A78BFA)
 ![LightGBM](https://img.shields.io/badge/LightGBM-0D0D1A?style=flat-square&logo=leaf&logoColor=A78BFA)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-0D0D1A?style=flat-square&logo=huggingface&logoColor=A78BFA)
@@ -67,7 +63,7 @@ I am a **Computer Science undergraduate** with a production track record in buil
 ![BM25](https://img.shields.io/badge/BM25%20Retrieval-0D0D1A?style=flat-square&logoColor=A78BFA)
 
 ### Cloud, DevOps & Tooling
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,nginx,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode&theme=dark" />
 
 </div>
 
@@ -80,13 +76,14 @@ I am a **Computer Science undergraduate** with a production track record in buil
 | Domain | Proficiency | Details |
 |:---|:---:|:---|
 | **Retrieval-Augmented Generation (RAG)** | ████████░░ `Advanced` | Hybrid BM25 + Dense retrieval, cross-encoder reranking, semantic chunking, ChromaDB |
-| **Large Language Models** | ███████░░░ `Proficient` | Prompt engineering, function calling, structured output, OpenAI / Claude APIs |
-| **Autonomous Agents** | ██████░░░░ `Developing` | LangGraph, tool-use patterns, decomposition, self-correction loops, multi-step planning |
 | **Time Series Forecasting** | ████████░░ `Advanced` | LightGBM, lag features, multi-city weighted averaging, APScheduler, feature stores |
+| **Autonomous Agents** | ███████░░░ `Proficient` | LangGraph, ReAct vs Plan-and-Execute, tool-use patterns, self-correction loops, multi-step planning |
+| **MCP / Agent Tooling & Memory** | ███████░░░ `Proficient` | MCP servers, hierarchical agent memory, token-efficient retrieval, PyPI packaging |
+| **Evaluation & LLM-as-Judge** | ███████░░░ `Proficient` | Custom eval harnesses, golden datasets, LLM-as-judge scoring, RAGAS, contradiction detection |
+| **Large Language Models** | ███████░░░ `Proficient` | Prompt engineering, function calling, structured output, OpenAI / Claude APIs |
 | **ML Engineering** | ███████░░░ `Proficient` | Production pipelines, model serving, ORM/CSV dual storage, lru_cache loaders |
-| **Computer Vision** | █████░░░░░ `Intermediate` | Object detection, license plate recognition, YOLO models, OpenCV |
 | **NLP / Embeddings** | ███████░░░ `Proficient` | sentence-transformers, BM25, dense retrieval, similarity search |
-| **Evaluation & LLM-as-Judge** | ████░░░░░░ `Learning` | RAGAS, LLM evaluation frameworks, contradiction detection |
+| **Computer Vision** | █████░░░░░ `Intermediate` | Object detection, license plate recognition, YOLO models, OpenCV |
 
 </div>
 
@@ -98,7 +95,7 @@ I am a **Computer Science undergraduate** with a production track record in buil
 <summary><b>⚡ NTPC-NVVN-MP — Electricity Demand Forecasting System</b></summary>
 <br/>
 
-> Production-grade electricity demand forecasting engine built during an internship at NTPC-NVVN, covering all Indian states. Integrates live weather signals, engineered lag features, and a multi-tier fallback chain into an end-to-end ML serving pipeline with a Django backend and scheduled inference.
+> Production-grade electricity demand forecasting engine built during an ML internship at NTPC-NVVN (May–Jun 2026), covering all Indian states. Integrates live weather signals, engineered lag features, and a multi-tier fallback chain into an end-to-end ML serving pipeline with a Django backend and scheduled inference.
 
 | Attribute | Details |
 |:---|:---|
@@ -127,6 +124,26 @@ I am a **Computer Science undergraduate** with a production track record in buil
 | **Fault Tolerance** | Diagnosed a structural token-overflow issue on Groq's free tier (9–15k token payloads vs. 8k TPM ceiling); built a three-tier LLM fallback (Groq → OpenRouter → local Ollama) and a 5-pipeline task-routing classifier |
 | **Evaluation** | Curated a 20-goal golden dataset with anchored success criteria for LLM-as-judge scoring across all three architectures |
 | **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-Akshat--Rai0%2FPLAN--EXECUTE--AGENT-7C3AED?style=flat-square&logo=github)](https://github.com/Akshat-Rai0/PLAN-EXECUTE-AGENT) |
+
+<br/>
+</details>
+
+---
+
+<details>
+<summary><b>🌳 TreeMem — Hierarchical Tree Memory for AI Agents (MCP Server)</b></summary>
+<br/>
+
+> A hierarchical memory layer for agents, served over MCP. Each topic is a tree: the parent node holds a concise summary, and child nodes hold progressively more detail. The agent reads the parent first and descends only when the query needs more — so it pays for detail only when it uses it.
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | Python · MCP · FastAPI · Cytoscape.js · Markdown storage |
+| **Efficiency** | MCP server cutting token usage **94–99%** vs flat-memory baselines (validated at 100–10,000 facts) |
+| **Architecture** | Folder-of-markdown tree with an append-only daily-note log as ground truth · the agent writes the summaries, so no hosted LLM is needed |
+| **Quality** | Production-grade pipeline with **446 passing tests** · custom eval harness · FastAPI + Cytoscape.js graph dashboard |
+| **Package** | [![PyPI](https://img.shields.io/badge/PyPI-treemem--agent-7C3AED?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/treemem-agent/) |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-Akshat--Rai0%2FtreeMem-7C3AED?style=flat-square&logo=github)](https://github.com/Akshat-Rai0/treeMem) |
 
 <br/>
 </details>
@@ -174,6 +191,10 @@ I am a **Computer Science undergraduate** with a production track record in buil
 ---
 
 <details>
+<summary><b>🗂 More Projects</b></summary>
+<br/>
+
+<details>
 <summary><b>📖 LLM From Scratch — GPT-2 Transformer Implementation</b></summary>
 <br/>
 
@@ -187,8 +208,6 @@ I am a **Computer Science undergraduate** with a production track record in buil
 
 <br/>
 </details>
-
----
 
 <details>
 <summary><b>🎵 Shazam Clone — Audio Fingerprinting System</b></summary>
@@ -205,8 +224,6 @@ I am a **Computer Science undergraduate** with a production track record in buil
 <br/>
 </details>
 
----
-
 <details>
 <summary><b>🚗 License Plate Recognition — Classical CV Pipeline</b></summary>
 <br/>
@@ -222,6 +239,8 @@ I am a **Computer Science undergraduate** with a production track record in buil
 <br/>
 </details>
 
+</details>
+
 ---
 
 ## 🏆 Achievements
@@ -230,8 +249,11 @@ I am a **Computer Science undergraduate** with a production track record in buil
 
 | Recognition | Details |
 |:---:|:---|
+| 📦 **PyPI Package — `treemem-agent`** | Published TreeMem as an installable package — [pypi.org/project/treemem-agent](https://pypi.org/project/treemem-agent/) |
+| 🏁 **Amazon Hackathon** | Top 1,000 team among 90,000 participants |
+| 🏁 **Adobe Hackathon** | Semifinalist |
+| 🏁 **Pantheon (BIT Mesra)** | Finalist |
 | 🧮 **LeetCode Rating: 1589** | Consistent problem-solving practice on LeetCode |
-| 🏁 **Hackathons** | Participated in hackathons hosted by Adobe, Flipkart, Amazon, and Smart India Hackathon (SIH) |
 | 🌐 **Open Source — LibreTranslate** | Diagnosed root cause of a translation quality issue, tracing it to a model-level limitation — [Issue #828](https://github.com/LibreTranslate/LibreTranslate/issues/828) |
 
 </div>
@@ -292,13 +314,12 @@ I am a **Computer Science undergraduate** with a production track record in buil
 status: Actively Building
 
 learning:
-  - LangGraph: state-machine orchestration for agentic systems
-  - LLM evaluation: RAGAS, LLM-as-judge, contradiction detection
+  - LLM evaluation: LLM-as-judge, RAGAS, contradiction detection
   - Advanced tool-use patterns and function calling
 
 building:
-  - Expanding DocuMentor with multi-doc cross-reference and re-ranking
-  - Refining agentic architecture benchmarks from the PLAN-EXECUTE-AGENT study
+  - TreeMem: eval v2 (composite questions, evidence field) and wider MCP-client testing
+  - ToolVeto: a small pre-execution tool-call gate model for agent guardrails (in progress)
 
 exploring:
   - Multi-agent collaboration frameworks
